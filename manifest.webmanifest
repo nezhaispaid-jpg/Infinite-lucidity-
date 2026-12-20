@@ -1,0 +1,13 @@
+
+{
+  "id": "/Infinite-lucidity-/",
+  "name": "Infinite Lucidity",
+  "short_name": "Lucidity",
+  "description": "A personal growth platform blending ancient wisdom, philosophy, daily reflections, mindset challenges, and habit tracking.",
+  "start_url": "/Infinite-lucidity-/",
+  "scope": "/Infinite-lucidity-/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#101827",
+  "theme_color": "#101827"
+}
