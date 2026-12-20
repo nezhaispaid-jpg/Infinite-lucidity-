@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101522">
+  <meta name="description" content="Infinite Lucidity — align thought, language, and action through daily reflection and practice.">
+  <title>Infinite Lucidity</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Infinite Lucidity home">
+        <span class="brand-mark">∞</span>
+        <span><strong>INFINITE LUCIDITY</strong><small>THE PRACTICE OF BECOMING</small></span>
+      </a>
+      <div class="top-actions"><button class="upgrade-button" id="upgradeBtn">Explore Premium</button><button class="profile-button" id="profileBtn" aria-label="Your profile">✦</button></div>
+    </header>
+
+    <main>
+      <section class="hero panel">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR DAILY PRACTICE</div>
+        <p class="date-line" id="todayDate"></p>
+        <h1>Clarity is not found.<br><em>It is cultivated.</em></h1>
+        <p class="hero-copy">Bring your thoughts, words, and actions into alignment. One intentional day at a time.</p>
+        <button class="primary-button" data-go="reflect">Begin today's reflection <span>↗</span></button>
+        <div class="hero-orbit" aria-hidden="true"><span>∞</span></div>
+      </section>
+
+      <section class="section-heading">
+        <div><p class="eyebrow">THE THREE PILLARS</p><h2>Practice alignment</h2></div>
+        <span class="muted">01 — 03</span>
+      </section>
+      <section class="pillar-grid">
+        <article class="pillar-card"><span class="pillar-icon">◉</span><h3>Thought</h3><p>Observe your mind. Choose what deserves your attention.</p></article>
+        <article class="pillar-card"><span class="pillar-icon">⌁</span><h3>Language</h3><p>Speak with intention. Let your words reflect your values.</p></article>
+        <article class="pillar-card"><span class="pillar-icon">↗</span><h3>Action</h3><p>Turn insight into practice through small, consistent steps.</p></article>
+      </section>
+
+      <section class="section-heading">
+        <div><p class="eyebrow">TODAY'S FOCUS</p><h2>A moment of wisdom</h2></div>
+      </section>
+      <section class="quote-card panel">
+        <span class="quote-mark">“</span>
+        <blockquote>You have power over your mind—not outside events. Realize this, and you will find strength.</blockquote>
+        <p>— Marcus Aurelius, <i>Meditations</i></p>
+        <div class="quote-rule"></div>
+        <p class="prompt">Consider: What is within your control today, and what can you release?</p>
+      </section>
+
+      <section class="section-heading">
+        <div><p class="eyebrow">YOUR MOMENTUM</p><h2>Small steps, repeated</h2></div>
+        <button class="text-button" data-go="habits">View habits →</button>
+      </section>
+      <section class="momentum panel">
+        <div><span class="muted">CURRENT STREAK</span><strong id="streak">0 days</strong></div>
+        <div class="progress-wrap"><div class="progress-label"><span>Today's habits</span><span id="habitProgress">0 / 3</span></div><div class="progress-track"><span id="progressBar"></span></div></div>
+      </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Main navigation">
+      <button class="nav-item active" data-tab="home"><span>⌂</span>Home</button>
+      <button class="nav-item" data-tab="reflect"><span>✎</span>Reflect</button>
+      <button class="nav-item" data-tab="challenges"><span>◇</span>Challenges</button>
+      <button class="nav-item" data-tab="habits"><span>✓</span>Habits</button>
+      <button class="nav-item" data-tab="wisdom"><span>✧</span>Wisdom</button>
+    </nav>
+  </div>
+
+  <dialog id="viewDialog" class="view-dialog">
+    <div class="dialog-top"><span class="eyebrow" id="dialogEyebrow">YOUR PRACTICE</span><button class="close-button" id="closeDialog" aria-label="Close">×</button></div>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
