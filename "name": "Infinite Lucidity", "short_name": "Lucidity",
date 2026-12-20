@@ -1,0 +1,34 @@
+
+{
+  "id": "/Infinite-lucidity-/",
+  "name": "Infinite Lucidity",
+  "short_name": "Lucidity",
+  "description": "A personal growth platform blending philosophy and ancient wisdom with daily practice. Build clarity through guided reflections, mindset challenges, and habit tracking.",
+  "start_url": "/Infinite-lucidity-/",
+  "scope": "/Infinite-lucidity-/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#1c1236",
+  "theme_color": "#2a1952",
+  "categories": ["lifestyle", "education"],
+  "icons": [
+    {
+      "src": "/Infinite-lucidity-/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Infinite-lucidity-/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/Infinite-lucidity-/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
